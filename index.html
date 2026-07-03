@@ -28,6 +28,14 @@
                 </button>
                 <h1>Products</h1>
                 <input type="text" id="search" placeholder="Search products..." class="search">
+                <select id="sort" class="sort">
+                    <option value="default">Sort by price</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+                <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+                    Cart <span class="cart-count" id="cartCount">0</span>
+                </button>
             </header>
 
             <div id="loader" class="loader">Loading products...</div>
@@ -37,6 +45,21 @@
             </div>
             <div id="products" class="products"></div>
         </main>
+
+        <!-- Cart panel -->
+        <aside class="cart" id="cart">
+            <div class="cart-head">
+                <h2>Your Cart</h2>
+                <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-foot">
+                <div class="cart-total">
+                    <span>Total</span>
+                    <strong id="cartTotal">$0.00</strong>
+                </div>
+            </div>
+        </aside>
     </div>
 
     <script src="script.js"></script>
